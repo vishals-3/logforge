@@ -34,6 +34,10 @@ jobs:
           find "$src" -name .DS_Store -delete
           echo "Unpacking from: $src"
           find "$src" -type f | sort
+          echo "===CI_YML_BEGIN==="
+          cat "$src/.github/workflows/ci.yml" || true
+          echo "===CI_YML_END==="
+          rm -f "$src/.github/workflows/ci.yml"
           cp -a "$src"/. .
           rm -f logforge.zip
           git config user.name "github-actions[bot]"
