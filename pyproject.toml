@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "logforge"
+version = "0.1.0"
+description = "Partitioned replicated append-only log broker core: ISR/high-watermark, idempotent producers, consumer groups, log compaction"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
